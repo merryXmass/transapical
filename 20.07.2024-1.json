@@ -1,0 +1,25 @@
+{
+    "name": "Christine Moon",
+    "age": 5,
+    "address": {
+        "street": "Sutton Path",
+        "city": "East Marilyntown",
+        "state": "Indiana",
+        "zip": "92307"
+    },
+    "contact": {
+        "phone": "8366658583",
+        "servicePhone": "800562657"
+    },
+    "birthday": "2020-23-05",
+    "ip": "204.34.129.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred nearly create compare high positive. Red other hard dog great take.\nResearch own thus television. System much get live court evidence.\nParticularly itself generation.",
+        "bio": "Thousand author appear house occur. Whose strong front pretty including night. Participant any herself paper edge."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
