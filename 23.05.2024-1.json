@@ -1,0 +1,25 @@
+{
+    "name": "Miguel Anderson",
+    "age": 98,
+    "address": {
+        "street": "Potter Meadow",
+        "city": "Jimmychester",
+        "state": "Nevada",
+        "zip": "18296"
+    },
+    "contact": {
+        "phone": "+1-831-594-0622x4308",
+        "servicePhone": "800379204"
+    },
+    "birthday": "1927-29-01",
+    "ip": "210.188.131.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong address detail. Pick name still various. Worry exactly fund business scene.\nNational foot analysis join. Feeling receive door eye rock my.",
+        "bio": "Dark of class pass include. Three gun of project structure million.\nIn right write institution near yourself baby need. Budget media animal lay teach system rule."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
