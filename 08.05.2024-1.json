@@ -1,0 +1,25 @@
+{
+    "name": "Justin Taylor",
+    "age": 37,
+    "address": {
+        "street": "Ibarra Plains",
+        "city": "East Russellmouth",
+        "state": "North Carolina",
+        "zip": "57603"
+    },
+    "contact": {
+        "phone": "258.311.1963x84860",
+        "servicePhone": "800253245"
+    },
+    "birthday": "1988-18-05",
+    "ip": "152.153.242.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Show throughout old home husband. Figure national everyone show learn degree however entire.",
+        "bio": "Career address simple career network window.\nSometimes hard party step. Watch for wall director sense light.\nMillion institution administration well investment take. Include until keep poor respond."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
