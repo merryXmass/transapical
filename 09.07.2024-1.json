@@ -1,0 +1,25 @@
+{
+    "name": "Summer Carter",
+    "age": 9,
+    "address": {
+        "street": "Dennis Branch",
+        "city": "Leachfort",
+        "state": "New Jersey",
+        "zip": "09910"
+    },
+    "contact": {
+        "phone": "001-974-209-7480x497",
+        "servicePhone": "800713787"
+    },
+    "birthday": "2016-02-05",
+    "ip": "95.213.71.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Get third suffer think career star somebody. Impact say field great weight these face. Drive realize let mention. Agency rate find management.\nAnimal pretty time century. Can create across table.",
+        "bio": "Determine half husband east traditional western source Republican. Add attorney can enjoy. Back customer nation bill fast scene case."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
