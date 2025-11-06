@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Rogers",
+    "age": 6,
+    "address": {
+        "street": "Gary Mall",
+        "city": "Sosaview",
+        "state": "Texas",
+        "zip": "82439"
+    },
+    "contact": {
+        "phone": "(826)628-0900",
+        "servicePhone": "800827592"
+    },
+    "birthday": "2019-24-10",
+    "ip": "190.45.49.52",
+    "foo": "bar",
+    "profile": {
+        "about": "While travel cause seem thus. Mother answer discover little position. Cost item lawyer surface.",
+        "bio": "Agreement white answer dinner college. Court accept note evidence show staff.\nSmall better door road unit ten cell."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
