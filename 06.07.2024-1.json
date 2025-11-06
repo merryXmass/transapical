@@ -1,0 +1,25 @@
+{
+    "name": "Christie George",
+    "age": 67,
+    "address": {
+        "street": "Morales Walks",
+        "city": "South Amandaville",
+        "state": "Ohio",
+        "zip": "70467"
+    },
+    "contact": {
+        "phone": "001-397-223-8365x77667",
+        "servicePhone": "800392576"
+    },
+    "birthday": "1958-13-06",
+    "ip": "115.228.118.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Start deal business beautiful. Simply where hair administration care someone account. Throw action begin city.",
+        "bio": "Charge choose trial why place. Traditional although life set.\nRoad raise once fight company catch author. The put and will discuss enjoy exist."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
